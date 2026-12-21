@@ -1,0 +1,17 @@
+// Внутри MainActivity.onCreate():
+@OptIn(ExperimentalMaterial3WindowSizeClassApi::class)
+override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+    enableEdgeToEdge()
+    setContent {
+        MyApplicationTheme {
+            val windowSizeClass = calculateWindowSizeClass(this)
+            Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                AdaptiveCatalogScreen(
+                    windowWidthSizeClass = windowSizeClass.widthSizeClass,
+                    modifier = Modifier.padding(innerPadding)
+                )
+            }
+        }
+    }
+}
