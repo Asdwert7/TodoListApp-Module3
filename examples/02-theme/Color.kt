@@ -1,0 +1,35 @@
+package com.example.myapplication.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Светлая тема (сине-бирюзовая палитра из Material Theme Builder)
+val primaryLight = Color(0xFF1F5D7A)
+val onPrimaryLight = Color(0xFFFFFFFF)
+val primaryContainerLight = Color(0xFFC5E7FF)
+val onPrimaryContainerLight = Color(0xFF001E2C)
+val secondaryLight = Color(0xFF4E616D)
+val onSecondaryLight = Color(0xFFFFFFFF)
+val secondaryContainerLight = Color(0xFFD1E5F4)
+val onSecondaryContainerLight = Color(0xFF0A1E28)
+val tertiaryLight = Color(0xFF605A7D)
+val onTertiaryLight = Color(0xFFFFFFFF)
+val backgroundLight = Color(0xFFF6FAFE)
+val onBackgroundLight = Color(0xFF181C20)
+val surfaceLight = Color(0xFFF6FAFE)
+val onSurfaceLight = Color(0xFF181C20)
+
+// Тёмная тема
+val primaryDark = Color(0xFF91CEF4)
+val onPrimaryDark = Color(0xFF00344A)
+val primaryContainerDark = Color(0xFF004C6A)
+val onPrimaryContainerDark = Color(0xFFC5E7FF)
+val secondaryDark = Color(0xFFB5C9D7)
+val onSecondaryDark = Color(0xFF20333E)
+val secondaryContainerDark = Color(0xFF364955)
+val onSecondaryContainerDark = Color(0xFFD1E5F4)
+val tertiaryDark = Color(0xFFC9C1EA)
+val onTertiaryDark = Color(0xFF312C4C)
+val backgroundDark = Color(0xFF0F1417)
+val onBackgroundDark = Color(0xFFDFE3E7)
+val surfaceDark = Color(0xFF0F1417)
+val onSurfaceDark = Color(0xFFDFE3E7)
